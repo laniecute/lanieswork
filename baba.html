@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+        
+       body {
+        font-family: 'Montserrat', sans-serif;
+        scroll-behavior: smooth;
+        width: 10  0%;
+        background: url(pics/bg.jpg);
+        background-position: center;
+        background-size: cover;
+        background-attachment: fixed; 
+        position: relative;
+    }
+
+        
+        .project-card:hover img {
+            transform: scale(1.05);
+        }
+        
+        .project-card img {
+            transition: transform 0.5s ease;
+        }
+        
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, #e5e7eb, transparent);
+        }
+        
+        .skill-badge:hover {
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="py-6 sticky top-0 bg-white shadow-sm z-50">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-teal-600">VRL</a>
+            <nav class="hidden md:flex space-x-10">
+                <a href="#about" class="hover:text-teal-600 transition">About</a>
+                <a href="#team" class="hover:text-teal-600 transition">Team</a>
+                <a href="#contact" class="hover:text-teal-600 transition">Contact</a>
+            </nav>
+            <button id="menu-toggle" class="md:hidden text-gray-700">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white px-6 py-4 shadow-md">
+            <a href="#about" class="block py-2 hover:text-teal-600 transition">About</a>
+            <a href="#team" class="block py-2 hover:text-teal-600 transition">Team</a>
+            <a href="#contact" class="block py-2 hover:text-teal-600 transition">Contact</a>
+        </div>
+    </header>
+
+    <section class="py-20 md:py-32">
+    <div class="container mx-auto px-6">
+        <div class="flex flex-col md:flex-row items-center">
+            <div class="w-full mb-10 text-center flex flex-col items-center justify-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-4 text-[#179c8d]">VRL</h1>
+
+           <h2 class="text-2xl md:text-3xl text-gray-700 mb-6">Creative Designer</h2>
+            <p class="text-lg text-gray-600 mb-8 max-w-xl">
+                We’re VRL, a passionate team of student designers and developers.  
+                We work together to create modern, user-friendly websites that blend creativity, function, and impact.
+            </p>
+        </div>
+
+
+
+            <div class="md:w-full flex justify-end pr-6">
+                <img src="pics/nobg.png" alt="" class="w-48 md:w-64 lg:w-80 h-auto object-contain">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <div class="section-divider"></div>
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-12 text-center text-[#179c8d]">About Us</h2>
+            <div class="max-w-3xl mx-auto">
+                <p class="text-lg text-gray-700 mb-6">
+                    Hello! we are VRL, consist of three IT students of Irene B. Antonio College of Mindanao. 
+                </p>
+                <p class="text-lg text-gray-700 mb-6">
+                    Our approach combines aesthetic sensibility with strategic thinking. we believe that great design is not just about how something looks, but how it works and how it makes people feel.
+                </p>
+                <p class="text-lg text-gray-700 mb-8">
+                    When we are not designing, you can find us sleeping in our pads, dreaming codes and problems that cannot be solved.
+                </p>
+              
+            </div>
+        </div>
+    </section>
+    <div class="section-divider"></div>
+
+    <!-- Team section -->
+    <section id="team" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-12 text-center text-[#179c8d]">Our Team</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <div class="project-card group rounded-lg overflow-hidden shadow-md hover:shadow-xl transition">
+    <div class="relative h-60 overflow-hidden bg-gray-200" >
+        <img src="pics/bens.jpg" alt="Vincent Pascual" class="w-full h-full object-cover" />
+    </div>
+    <div class="p-6">
+        <h3 class="text-xl font-semibold mb-2">Vincent Pascual</h3>
+        <p class="text-gray-600 mb-4">Frontend Developer</p>
+        <a href="#" class="inline-flex items-center text-teal-600 hover:text-teal-800 transition">
+            <span  onclick="window.location.href='vince.html'">View Profile</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+        </a>
+    </div>
+</div>
+                 
+<div class="project-card group rounded-lg overflow-hidden shadow-md hover:shadow-xl transition">
+    <div class="relative h-60 overflow-hidden bg-gray-200" >
+        <img src="pics/lan.jpg" alt="Vincent Pascual" class="w-full h-full object-cover" />
+    </div>
+    <div class="p-6">
+        <h3 class="text-xl font-semibold mb-2">Lelanie Oppus</h3>
+        <p class="text-gray-600 mb-4">Web Designer</p>
+        <a href="#" class="inline-flex items-center text-teal-600 hover:text-teal-800 transition">
+            <span  onclick="window.location.href='lanie.html'">View Profile</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+        </a>
+    </div>
+</div>
+
+                  <div class="project-card group rounded-lg overflow-hidden shadow-md hover:shadow-xl transition">
+    <div class="relative h-60 overflow-hidden bg-gray-200" >
+        <img src="pics/recs.jpg" alt="Vincent Pascual" class="w-full h-full object-cover" />
+    </div>
+    <div class="p-6">
+        <h3 class="text-xl font-semibold mb-2">Recson Clinth Jungco</h3>
+        <p class="text-gray-600 mb-4">Backend Developer</p>
+        <a href="#" class="inline-flex items-center text-teal-600 hover:text-teal-800 transition">
+            <span  onclick="window.location.href='recs.html'">View Profile</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+        </a>
+    </div>
+</div>
+
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-12 text-center text-[#179c8d]">Get In Touch</h2>
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden">
+                    <div class="p-8">
+                        <form id="contact-form" class="space-y-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                                    <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-teal-500 focus:border-teal-500" required>
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                                    <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-teal-500 focus:border-teal-500" required>
+                                </div>
+                            </div>
+                            <div>
+                                <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Inquiry</label>
+                                <input type="text" id="subject" name="subject" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-teal-500 focus:border-teal-500" required>
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                                <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-teal-500 focus:border-teal-500" required></textarea>
+                            </div>
+                            <div>
+                                <button type="submit" class="w-full bg-teal-600 hover:bg-teal-700 text-white font-medium py-3 px-4 rounded-md transition">Send Message</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="mt-16 text-center">
+                    <p class="text-lg mb-4">Prefer to connect directly?</p>
+                    <div class="flex flex-col md:flex-row justify-center gap-6 md:gap-12">
+                        <a href="mailto:hello@example.com" class="flex items-center justify-center md:justify-start gap-2 text-gray-700 hover:text-teal-600 transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                            <span>VRL3@gmail.com</span>
+                        </a>
+                        <a href="tel:+1234567890" class="flex items-center justify-center md:justify-start gap-2 text-gray-700 hover:text-teal-600 transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                            </svg>
+                            <span>+6393 0935 1178</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 bg-gray-100">
+    <div class="container mx-auto px-6">
+        <div class="flex justify-center">
+            <p class="text-gray-600 text-center">&copy; 2025 VRL All rights reserved.</p>
+        </div>
+    </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+      
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+        
+        const contactForm = document.getElementById('contact-form');
+        
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(contactForm);
+            const formValues = Object.fromEntries(formData.entries());
+            
+            let isValid = true;
+            for (const value of Object.values(formValues)) {
+                if (!value.trim()) {
+                    isValid = false;
+                    break;
+                }
+            }
+            
+            if (isValid) {
+                contactForm.innerHTML = `
+                    <div class="bg-green-50 border-l-4 border-green-500 p-4 rounded">
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <svg class="h-5 w-5 text-green-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                            </div>
+                            <div class="ml-3">
+                                <p class="text-sm font-medium text-green-800">
+                                    Message sent successfully! I'll get back to you soon.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96384c88714fbc3d',t:'MTc1MzI0MzUyMS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
